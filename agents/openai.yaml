@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Role Transcript"
+  short_description: "Build role-labeled verbatim transcript from YouTube or MP3"
+  default_prompt: "Use $youtube-role-transcript to turn a YouTube link or mp3 into a role-labeled verbatim transcript."
